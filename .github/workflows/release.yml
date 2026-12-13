@@ -1,0 +1,26 @@
+name: 日本刀リソースパックZIP自動生成
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 二重フォルダ防止ZIP作成
+        run: |
+          cd pack
+          zip -r ../Eaglercraft-26-3-JapaneseSword-JP.zip .
+      - name: GitHub Releasesに公開
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: 日本刀 3Dリソースパック v1.0.${{ github.run_number }}
+          files: Eaglercraft-26-3-JapaneseSword-JP.zip
+          make_latest: true
