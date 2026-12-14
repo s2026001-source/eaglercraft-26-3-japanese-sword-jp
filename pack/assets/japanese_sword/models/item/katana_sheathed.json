@@ -61,13 +61,13 @@
   ],
   "display": {
     "thirdperson_righthand": {
-      "rotation": [ 65, -90, 0 ],
-      "translation": [ 0, 1.5, 2.5 ],
+      "rotation": [ 110, 0, -10 ],
+      "translation": [ 0, -1.5, -2.5 ],
       "scale": [ 1.15, 1.15, 1.15 ]
     },
     "firstperson_righthand": {
-      "rotation": [ 45, -90, 10 ],
-      "translation": [ 2.0, 2.0, 1.5 ],
+      "rotation": [ 65, -15, 15 ],
+      "translation": [ 1.5, 0.5, -1.0 ],
       "scale": [ 0.95, 0.95, 0.95 ]
     },
     "gui": {
